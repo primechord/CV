@@ -1,33 +1,28 @@
 # Nikolay Nedoseykin
 
-Software Engineer in Test / SDET (Kotlin)
+Software Engineer in Test (SDET) | AI Agents | Quality Gates | Kotlin
 
 ### Contact
 
-<div id="webaddress">
-<a href="mailto:nedoseykinn@gmail.com">Email</a>
-| <a href="https://t.me/primechord">Telegram</a>
-| <a href="https://www.linkedin.com/in/primechord">LinkedIn</a>
-</div>
+Email: nedoseykinn@gmail.com | LinkedIn: https://www.linkedin.com/in/primechord | Telegram: @primechord
 
 ## Summary
 
-Software Engineer in Test focused on engineering productivity  
-with 7+ years of experience in QA and test automation.  
-Specialized in Kotlin and software quality practices,  
-including test automation, Quality Gates, CI/CD, static analysis, and improving production code.  
-I used to work with Python and Java.  
-Experienced with Android, backend services, and the IntelliJ Platform.  
+Software Engineer in Test (SDET) with 7+ years in QA and test automation, 
+focused on engineering productivity and software quality.  
+Kotlin specialist across Android, backend services, and the IntelliJ Platform:  
+test automation, Quality Gates, CI/CD, static analysis, and production code improvements.  
+Also I have experience working with Java and Python.  
 At Yandex, worked on automation for the Yandex Eats mobile platform.  
 Currently responsible for QA and CI processes at an AI-first product company.  
-Speaker at HeisenBug 2024 and 2025 and author of technical articles.
+Speaker at HeisenBug 2024/2025 and author of technical articles.
 
 ## Publications & Talks
 
 * [HABR](https://habr.com/ru/users/primechord/publications/articles/)
+* [GITHUB](https://github.com/primechord)
 * [HEISENBUG 2024](https://youtu.be/16GK6UWpCis)
 * [HEISENBUG 2025](https://youtu.be/C2QC_5uHaxg)
-* [GITHUB](https://github.com/primechord)
 
 ## Experience
 
@@ -45,26 +40,25 @@ writing custom rules, and fixing issues identified in production code
 • Develop new GitHub Actions workflows and automated checks for product development,
 including string resources validation, artifact size checks (app, PR), dependencies analysis (trivy, gradle), and more
 • Conduct code reviews for both automated tests and production code
-• Triage user bug reports
-• Created SKILLs for the AI agent covering code review and bug triage processes
+• Created SKILLs for the AI agent covering code review and bug triage processes. Dramatically reduce triage time.
 ```
 
 Yandex — Senior Test Automation Engineer  
 `March 2022 — April 2025`
 
 ```
-Yandex:
-• Developed and improved Android UI tests; end-to-end tests for backend services,
-increasing their speed and stability
-• Improved code quality in test automation using static analyzers (Detekt, Qodana).
-Reduced the time to merge PRs in the test automation repository by ~30%
+Yandex (Eats, Fintech):
+• Developed and improved Android UI tests. Increasing their speed and stability
 • Improved production code quality using static analysis
 and contributed fixes directly to production code
-• Developed custom Detekt rules
 • Built and improved Quality Gates and product CI/CD pipelines
+• Developed custom Detekt rules
+• Developed end-to-end tests for backend services
+• Improved code quality in test automation using static analyzers (Detekt, Qodana).
+Reduced the time to merge PRs in the test automation repository by ~30%
 • Conducted 10+ technical interviews for Test Automation Engineer positions
 
-Delivery Club before it was integrated into Yandex:
+Delivery Club (acquired by Yandex):
 • Migrated mobile tests to Allure TestOps and updated CI accordingly
 • Reviewed pull requests with automated tests
 • Trained colleagues in Android UI test automation
@@ -85,7 +79,6 @@ simplifying test development
 • Addressed flaky tests and reduced overall test execution time
 • Reduced technical debt and the number of anti-patterns in the project
 • Reviewed all changes to the test automation codebase
-
 • Integrated tests into GitLab CI pipelines using YAML configuration,
 Python and Bash scripts, and Gradle tasks,
 with configurable run parameters, scheduled execution, and messenger notifications
@@ -108,9 +101,11 @@ Performed functional and regression testing of web applications
 
 ### Skills
 
-`Kotlin` `Allure` `JUnit` `Retrofit` `Kaspresso` `IntelliJ Platform`
-
-`Gradle` `GitLab CI` `GitHub Actions` `TeamCity` `Detekt` `Jetpack Compose` `Testcontainers`
+Coding: `Kotlin` (primary), `Java`, `Python`  
+Testing: `Allure`, `Kaspresso`, `Espresso`, `UiAutomator`, `Retrofit`, `Testcontainers`, `Gradle`, `JUnit`  
+CI: `GitLab CI`, `GitHub Actions`, `TeamCity`  
+Static analysis: `Detekt` (incl. custom rules), `ArchUnit`  
+Platforms: `Android`, `Jetpack Compose`, `IntelliJ Platform`  
 
 ### Languages
 
