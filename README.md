@@ -10,11 +10,11 @@ Email: nedoseykinn@gmail.com | LinkedIn: https://www.linkedin.com/in/primechord 
 
 Software Engineer in Test (SDET) with 7+ years in QA and test automation, 
 focused on engineering productivity and software quality.  
-Kotlin specialist across Android, backend services, and the IntelliJ Platform:  
+Kotlin specialist across Android, backend services, and desktop:  
 test automation, Quality Gates, CI/CD, static analysis, and production code improvements.  
 Also I have experience working with Java and Python.  
 At Yandex, worked on automation for the Yandex Eats mobile platform.  
-Currently responsible for QA and CI processes at an AI-first product company.  
+Formerly responsible for QA and CI processes at an AI-first startup.  
 Speaker at HeisenBug 2024/2025 and author of technical articles.
 
 ## Publications & Talks
@@ -27,20 +27,21 @@ Speaker at HeisenBug 2024/2025 and author of technical articles.
 ## Experience
 
 Explyt — Software Engineer in Test  
-`November 2025 — Present`
+`November 2025 — November 2026`
 
 ```
-• Sole QA Engineer at an AI-startup:
-responsible for QA and CI processes and involved in dogfooding the AI agent
-• Built UI tests for an IntelliJ plugin from scratch 
-and integration tests for critical backend services, with dependency isolation using Testcontainers;
+• Sole QA Engineer at an AI-first startup:
+was responsible for QA and CI processes and involved in dogfooding the AI agent
+• Built UI tests for an IntelliJ plugin from scratch
+• Built integration tests for critical backend services from scratch, with dependency isolation using Testcontainers;
 transferred test maintenance to developers
-• Develop Quality Gates by introducing Detekt and ArchUnit checks,
+• Developed Quality Gates by introducing Detekt and ArchUnit checks,
 writing custom rules, and fixing issues identified in production code
-• Develop new GitHub Actions workflows and automated checks for product development,
+• Developed new GitHub Actions workflows and automated checks for product development,
 including string resources validation, artifact size checks (app, PR), dependencies analysis (trivy, gradle), and more
-• Conduct code reviews for both automated tests and production code
-• Created SKILLs for the AI agent covering code review and bug triage processes. Dramatically reduce triage time.
+• Conducted code reviews for both automated tests and production code
+• Created SKILLs for the AI agent covering code review and bug triage processes. 
+Dramatically reduced triage time (from an hour to minutes)
 ```
 
 Yandex — Senior Test Automation Engineer  
@@ -79,8 +80,7 @@ simplifying test development
 • Addressed flaky tests and reduced overall test execution time
 • Reduced technical debt and the number of anti-patterns in the project
 • Reviewed all changes to the test automation codebase
-• Integrated tests into GitLab CI pipelines using YAML configuration,
-Python and Bash scripts, and Gradle tasks,
+• Integrated tests into GitLab CI pipelines using scripts (Python, Bash) and Gradle tasks,
 with configurable run parameters, scheduled execution, and messenger notifications
 • Configured environments on Linux VMs and maintained a fleet of Android devices
 ```
